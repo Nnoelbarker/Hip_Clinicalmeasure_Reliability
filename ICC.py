@@ -3,7 +3,7 @@ import pingouin as pg
 import numpy as np
 
 
-df = pd.read_excel(r"C:\Users\mbznn\Documents\Hip_publication\Full_Dataset.xlsx")
+#df = pd.read_excel
 
 measures = ["NS", "ER", "IR"]
 

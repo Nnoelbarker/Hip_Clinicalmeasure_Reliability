@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 
-file_path = r"C:\Users\mbznn\Documents\Hip_publication\Full_Dataset.xlsx"
+#file_path =
 df = pd.read_excel(file_path)
 
 measures = ['NS', 'ER', 'IR']
